@@ -1,0 +1,8 @@
+:HL["/noka-prelanzamiento-previa/_next/static/chunks/2rkq872hgkswt.css","style"]
+:HL["/noka-prelanzamiento-previa/_next/static/chunks/1-k_osb89ssjs.css","style"]
+:HL["/noka-prelanzamiento-previa/_next/static/chunks/3tm-m_nrveoqz.css","style"]
+:HL["/noka-prelanzamiento-previa/marca/noka-dark.svg","image"]
+:HL["/noka-prelanzamiento-previa/marca/noka-light.svg","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"(pre)","h":112,"c":"$Q2"}]]
+0:{"b":"-uTFR1rFxmlW80eskSrAw","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
