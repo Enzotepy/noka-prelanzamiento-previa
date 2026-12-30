@@ -1,8 +1,8 @@
-:HL["/noka-prelanzamiento-previa/_next/static/chunks/3gpzv7f__em62.css","style"]
+:HL["/noka-prelanzamiento-previa/_next/static/chunks/14fy5vr-c0kho.css","style"]
 :HL["/noka-prelanzamiento-previa/_next/static/chunks/1-k_osb89ssjs.css","style"]
-:HL["/noka-prelanzamiento-previa/_next/static/chunks/17fre1ehkbj16.css","style"]
+:HL["/noka-prelanzamiento-previa/_next/static/chunks/0-nitue7a57u0.css","style"]
 :HL["/noka-prelanzamiento-previa/marca/noka-dark.svg","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"demostracion","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"(pre)","h":112,"c":"$Q2"}]]
-0:{"b":"nAojJ9jsP0ctvP5n3wbqy","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"Wps_OpTpXCIvSfLu7Ztmn","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
